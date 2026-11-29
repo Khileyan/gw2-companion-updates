@@ -1,0 +1,11 @@
+{
+  "schema": 2,
+  "version": "5.9.0-rc.26",
+  "channel": "preview",
+  "download_url": "https://api.github.com/repos/Khileyan/gw2-companion-updates/releases/assets/807073123",
+  "sha256": "24add0baa8dc46d394ed39a43def8b32fa9eb6cb56a50cedde279978c9d33237",
+  "bytes": 516063,
+  "min_updater_version": "5.9.0-rc.7",
+  "changelog": "# RC26 – Vorschau der neuen Windows-Oberfläche\n\n- Das reguläre Update installiert die neue Desktopansicht auf Windows x64. Beim ersten Öffnen lädt der Companion die geprüfte Electron-Laufzeit separat herunter (rund 151 MiB). Spätere Starts verwenden die lokale Kopie.\n- Die Übersicht, globale Gegenstandssuche, Katalogdetails, das Widget und die Einstellungen sind in der Desktopansicht verfügbar. Eine lokale Profilkopie übernimmt unterstützte Einstellungen, Pläne und GW2-Daten aus der bestehenden Installation.\n- Über das Companion-Symbol im Windows-Infobereich erreichst du die klassische Ansicht mit den bisherigen Funktionen, der Verbindung und der Update-Installation. Bei einem fehlgeschlagenen Desktop-Start erscheint die klassische Ansicht. Den Desktop kannst du über dasselbe Symbol erneut öffnen.\n- Der Vollinstaller dient der Ersteinrichtung. Auf RC25 startest du den Wechsel über „Nach Updates suchen“ in der klassischen Ansicht.\n\n## Abnahme\n\nDie automatischen Prüfungen verwenden das fertige RC26-Paket. Ein temporäres RC25-Profil prüft die Aktivierung und den Rückfall. Die native Prüfung deckt Fensterstart, Profilkopie und Reparatur der heruntergeladenen Laufzeit ab. Die Abnahme mi",
+  "signature": "Jd/UdHqbATBa8/4dZQ1qNK0/FDuLXCzFWslbe6TOhEXka79j4XZVmwzves5y8lp2EoRpWTtyuC75p8ESouWkBQ=="
+}
