@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "5.9.0-rc.28",
+  "version": "5.9.0-rc.29",
   "channel": "preview",
-  "download_url": "https://api.github.com/repos/Khileyan/gw2-companion-updates/releases/assets/808409010",
-  "sha256": "cd6c0904c0157a3a413655065a296ef99a00ad3889774c794919502b7b155c73",
-  "bytes": 555370,
+  "download_url": "https://api.github.com/repos/Khileyan/gw2-companion-updates/releases/assets/808618206",
+  "sha256": "2effd0749104b2cf6d89e739b101054281e7a36495626fdbcba81112b0f87c36",
+  "bytes": 556138,
   "min_updater_version": "5.9.0-rc.7",
-  "changelog": "RC28 vereint die geprüfte System-Laufzeit mit der Desktop-Oberfläche, globaler Suche, Werkstatt und Einkaufsliste, Marktansichten und lokalen Aufgaben.",
-  "signature": "n/SWvBSixuTiEyXbT8iwSQj5U+kyunxZ9fM01yVcuXy6BwRUxbqkwOxcAzSzNsnAUk6MQ/be7RDYLMx5zf3QBw=="
+  "changelog": "RC29-Hotfix: schnellerer Datenabgleich, Update installieren im neuen Desktop-Fenster und fehlertoleranter Wiki-Abgleich bei unvollständigen Beziehungen.",
+  "signature": "+zMvO/ZcojjgUQMCz9xFuqZuByLBb7iihRNpuSgUlrna/Le4tvTN0oxnlvXr4+UWXCCg+iblRqid8h38GIIkDw=="
 }
