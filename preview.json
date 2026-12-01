@@ -1,11 +1,11 @@
 {
   "schema": 2,
-  "version": "5.9.0-rc.29",
+  "version": "5.9.0-rc.30",
   "channel": "preview",
-  "download_url": "https://api.github.com/repos/Khileyan/gw2-companion-updates/releases/assets/808618206",
-  "sha256": "2effd0749104b2cf6d89e739b101054281e7a36495626fdbcba81112b0f87c36",
-  "bytes": 556138,
+  "download_url": "https://api.github.com/repos/Khileyan/gw2-companion-updates/releases/assets/815058422",
+  "sha256": "2aa1b53f953c64d313d29e7388d2717c5c333a7972556536313cf3a9bebaed9e",
+  "bytes": 1197527,
   "min_updater_version": "5.9.0-rc.7",
-  "changelog": "RC29-Hotfix: schnellerer Datenabgleich, Update installieren im neuen Desktop-Fenster und fehlertoleranter Wiki-Abgleich bei unvollständigen Beziehungen.",
-  "signature": "+zMvO/ZcojjgUQMCz9xFuqZuByLBb7iihRNpuSgUlrna/Le4tvTN0oxnlvXr4+UWXCCg+iblRqid8h38GIIkDw=="
+  "changelog": "RC30 aktualisiert die Desktop-Oberfläche mit Panoramabannern und einem flachen Randpfeil zum Ein- und Ausklappen des Widgets.",
+  "signature": "Gd7pnIeTKiDpOi0N+grgx10RSxSEV/w7cHxL/jN7CLVkx4QrZXb0j5SKus8+35oyz/PBJ4RyzdOYb/clHHuQCw=="
 }
